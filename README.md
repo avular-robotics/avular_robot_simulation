@@ -35,10 +35,10 @@ cd <your-ros-workspace>/src
 
 git clone -b jazzy git@github.com:avular-robotics/avular_robot_simulation.git
 git clone -b main git@github.com:avular-robotics/avular_origin_description.git
-git clone -b main git@github.com:avular-robotics/avular_uav_descriptions.git
+git clone -b main git@github.com:avular-robotics/avular_uav_description.git
 
 cd avular_origin_description && git lfs pull && cd ..
-cd avular_uav_descriptions && git lfs pull && cd ..
+cd avular_uav_description && git lfs pull && cd ..
 ```
 
 Continue with installing the ROS2 messages specifically developed for the Origin One (`avular_origin-msgs` is required for the **Origin One**  and it is used by the package `origin_mocks` to publishes message also present on the real Origin One:
@@ -105,10 +105,10 @@ mkdir -p ~/your-ros-workspace/src && cd ~/your-ros-workspace/src
 
 git clone -b jazzy git@github.com:avular-robotics/avular_robot_simulation.git
 git clone -b main git@github.com:avular-robotics/avular_origin_description.git
-git clone -b main git@github.com:avular-robotics/avular_uav_descriptions.git
+git clone -b main git@github.com:avular-robotics/avular_uav_description.git
 
 cd avular_origin_description && git lfs pull && cd ..
-cd avular_uav_descriptions && git lfs pull && cd ..
+cd avular_uav_description && git lfs pull && cd ..
 ```
 
 Allow Docker containers to connect to your X server, then start the container:
